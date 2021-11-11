@@ -29,6 +29,7 @@
     "express-session": "^1.17.2",
     "forever": "^4.0.1",
     "fork": "^1.3.1",
+    "log4js": "^6.3.0",
     "minimist": "^1.2.5",
     "mongoose": "^5.13.12",
     "normalizr": "^3.6.1",
